@@ -1,0 +1,13 @@
+[Unit]
+Description=Tasks bot
+After=network.target
+
+[Service]
+User=root
+WorkingDirectory=/root/tasks_bot
+ExecStart=/root/tasks_bot/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

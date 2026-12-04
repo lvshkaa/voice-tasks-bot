@@ -1,0 +1,8 @@
+creds.json
+.env
+venv/
+__pycache__/
+*.ogg
+*.mp3
+*.wav
+upload-to-github.bat
